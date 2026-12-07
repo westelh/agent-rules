@@ -33,10 +33,10 @@ later decisions, and do not repeat what the PR or the git history shows.
 
 Write the history of a decision (the options compared, why the others were
 not taken, and the checks of assumptions and research results) in the issue's
-documents instead of leaving it only in an agent session. In the PR description, write only
-the explanation of the diff (what changed and how, why, and how the diff was
-checked). When unsure which one a text belongs to, ask whether it would change
-if the diff changed: if so, write it in the PR; if not, in the issue. Do not
+documents instead of leaving it only in an agent session. In the PR description,
+write only what the diff does not show (see Pull Requests). When unsure which
+one a text belongs to, ask whether it would change if the diff changed: if so,
+write it in the PR; if not, in the issue. Do not
 write records in PR comments, and do not put design documents in the
 repository. These are records of their time, so do not update them when they
 become outdated.
@@ -150,11 +150,17 @@ When you name a specific branch in an issue, PR or comment, link it as
 ## Pull Requests
 
 Open a draft PR right after the first push, so the Linear issue links to it
-and shows how far the work has gone. Keep a short list of done and remaining
-work at the top of the PR description, mirroring the issue's pre-merge
-acceptance criteria, and update it at every handoff. Leave out steps every PR
-goes through, such as review. Mark the PR ready for review once every
-criterion is verified.
+and shows how far the work has gone. Do not copy the issue's acceptance
+criteria into the PR description. Check each criterion off in the issue as you
+verify it. Mark the PR ready for review once every criterion is verified.
+
+In the PR description, write only what the diff does not show:
+
+- The reason, when the diff does not make it clear.
+- How the diff was checked, and the result.
+- The magic word for each issue it refers to.
+
+Do not describe what changed.
 
 When you handle review findings, reply in each finding's thread after pushing
 the work, once per thread:
