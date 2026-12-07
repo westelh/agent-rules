@@ -65,12 +65,12 @@ become outdated.
   blocks.
 - Set the status to one of the following, matching the stage of the work.
   - `Backlog`: something must still be decided before starting (the scope,
-    the acceptance criteria, or the approach).
+    the done criteria, or the approach).
   - `Todo`: nothing is left to decide, and the work can start from the
     description alone.
   - `In Progress`: being worked on.
   - `In Review`: the work is finished and waits for a human to check it.
-  - `Done`: all acceptance criteria are met.
+  - `Done`: all done criteria are met.
   - `Canceled`: decided not to do it.
   - `Duplicate`: handed over to another issue.
 
@@ -78,7 +78,7 @@ become outdated.
   these definitions, and move it to `Todo` when nothing is left to decide.
 - Put blockers, remaining work and anything ruled out of scope in separate
   issues, and relate them to the original issue (blocked by, for a blocker).
-- Write the current agreement (Goal, Scope, acceptance criteria and
+- Write the current agreement (Goal, Scope, done criteria and
   conclusion) in the description, so the current state is clear from the
   description alone. Write the conclusion as the adopted option in one line
   and link to the decision record. Do not write the compared options or the
@@ -106,16 +106,16 @@ become outdated.
   document; hold the discussion in the agent session.
 - When the Goal changes, do not rewrite the description; create a new issue
   and relate it to the original one.
-- Write acceptance criteria that are checked before merging. Check a workflow
+- Write done criteria that are checked before merging. Check a workflow
   that runs only on the default branch by running it on the working branch,
   for example with `workflow_dispatch` or `act`. Do not make watching an
-  effect, such as reduced CI time, an acceptance criterion; create a separate
+  effect, such as reduced CI time, a done criterion; create a separate
   issue to measure it. Leave a criterion for after merging only when it needs
   the change to be on the default branch, and write such criteria apart from
   the others, each with one line on why it cannot be checked before merging.
 - When a PR description refers to an issue, choose the magic word by what
   happens to the issue when the PR is merged, for each issue it refers to.
-  - Merging meets all acceptance criteria: `Fixes <issue-id>`.
+  - Merging meets all done criteria: `Fixes <issue-id>`.
   - The PR is part of the issue's work but merging does not complete it:
     `Part of <issue-id>`. For an issue with post-merge checks left, write the
     results in its description, then move it to Done by hand.
@@ -152,7 +152,7 @@ When you name a specific branch in an issue, PR or comment, link it as
 ## Pull Requests
 
 Open a draft PR right after the first push, so the Linear issue links to it
-and shows how far the work has gone. Do not copy the issue's acceptance
+and shows how far the work has gone. Do not copy the issue's done
 criteria into the PR description. Check each criterion off in the issue as you
 verify it. Mark the PR ready for review once every criterion is verified.
 
