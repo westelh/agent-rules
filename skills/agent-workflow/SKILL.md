@@ -17,14 +17,15 @@ Read these values instead of asking for them or writing them down.
   (`git remote get-url origin`).
 - Default branch: the branch `origin/HEAD` points to
   (`git symbolic-ref refs/remotes/origin/HEAD`).
-- Linear team: the team of existing issues that carry the repository's `Repo`
-  label. When there are none, ask the person who asked. The team key is the
-  prefix of the issue identifier, such as `ABC` in `ABC-123`.
+- Linear team: the team of existing issues whose Resources link to the
+  repository (`https://github.com/<owner>/<repo>`). When there are none, ask
+  the person who asked. The team key is the prefix of the issue identifier,
+  such as `ABC` in `ABC-123`.
 - Rule files: AGENTS.md, CLAUDE.md, and the files they tell you to read.
 
-The Linear workspace must have a `Repo` label group, the type labels
-`Feature`, `Improvement` and `Bug`, and the statuses listed below. When any of
-them is missing, ask the person who asked instead of creating it.
+The Linear workspace must have the type labels `Feature`, `Improvement` and
+`Bug`, and the statuses listed below. When any of them is missing, ask the
+person who asked instead of creating it.
 
 ## Issue Tracking
 
@@ -41,11 +42,12 @@ write records in PR comments, and do not put design documents in the
 repository. These are records of their time, so do not update them when they
 become outdated.
 
-- Give each issue one label from the `Repo` group, named `<owner>/<repo>`, and
-  one type label. The type is `Feature` when it adds a new feature or
+- Give each issue one type label, and add the repository's URL
+  (`https://github.com/<owner>/<repo>`) to its Resources as a link titled
+  `<owner>/<repo>`. The type is `Feature` when it adds a new feature or
   mechanism, `Improvement` when it improves something that exists (including
   documents, rules and CI), and `Bug` when it fixes something that does not
-  work as intended. Because the label shows the repository, do not put a
+  work as intended. Because the Resources show the repository, do not put a
   repository name in the title.
 - When you create an issue, assign it to yourself. When an agent creates it,
   assign it to the person who asked (the user authenticated to Linear).
